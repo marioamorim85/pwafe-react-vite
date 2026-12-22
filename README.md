@@ -1,4 +1,16 @@
-# 🚀 PWAFE - React + Vite Project
+# PWAFE · Programação Web com React e Vite
+
+## Laboratório de estado · Contador com limites
+
+Abre [Counter.jsx](src/Counter.jsx) e segue o valor desde `useState(min)` até à função `clamp`. Experimenta o componente com estes parâmetros numa cópia local:
+
+```jsx
+<Counter min={2} max={9} step={3} title="Lugares ocupados" />
+```
+
+Parte de 2 e incrementa três vezes. A sequência esperada é **2 → 5 → 8 → 9**. O último passo termina no máximo permitido. Depois usa a reposição e confirma que regressa a 2. O que deve acontecer à percentagem quando os limites são iguais?
+
+## Ambiente
 
 ![React](https://img.shields.io/badge/React-19.1.1-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-Latest-646CFF?style=for-the-badge&logo=vite&logoColor=white)
@@ -20,36 +32,12 @@ Esta aplicação React moderna utiliza Vite como bundler para um desenvolvimento
 - 🔧 **ESLint** configurado para qualidade de código
 - 📊 **Componentes reutilizáveis**
 
-## 🏗️ Estrutura do Projeto
+## Estrutura do projeto
 
-```
-src/
-├── components/          # Componentes reutilizáveis
-│   └── Card.jsx
-├── assets/             # Recursos estáticos
-│   └── react.svg
-├── pages/              # Páginas da aplicação
-│   ├── Home.jsx
-│   ├── About.jsx
-│   └── Contact.jsx
-├── components/         # Componentes principais
-│   ├── Header.jsx
-│   ├── Footer.jsx
-│   └── Counter.jsx
-├── App.jsx            # Componente principal
-├── main.jsx           # Ponto de entrada
-├── App.css            # Estilos do App
-└── index.css          # Estilos globais
-```
-
-## 🛠️ Tecnologias Utilizadas
-
-- **React 19.1.1** - Biblioteca JavaScript para construção de interfaces
-- **Vite** - Build tool e dev server ultra-rápido
-- **TailwindCSS 4.1.13** - Framework CSS utility-first
-- **React Router DOM 7.9.1** - Roteamento para aplicações React
-- **ESLint** - Ferramenta de linting para JavaScript
-- **LightningCSS** - Processador CSS rápido
+- [Entrada da aplicação](src/main.jsx)
+- [Composição da interface](src/App.jsx)
+- [Contador](src/Counter.jsx)
+- [Dependências e comandos](package.json)
 
 ## 🚀 Como executar
 
